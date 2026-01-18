@@ -1,0 +1,16 @@
+{
+    "name": "lenovo/laravel-module",
+    "description": "Laravel custom module generator",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Lenovo\\LaravelModule\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Gabriel"
+        }
+    ],
+    "require": {}
+}
